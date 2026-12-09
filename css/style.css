@@ -344,7 +344,6 @@ p {
     font-weight: 700;
 }
 
-/* Right Column - Skills Card */
 .skills-intro {
     color: #b5b5b5;
     font-size: 0.95rem;
@@ -392,7 +391,6 @@ p {
     font-weight: 600;
 }
 
-/* Contact Popup Modal */
 .modal-overlay {
     position: fixed;
     inset: 0;
@@ -438,7 +436,6 @@ p {
 
 .section-title span {
     color: #D4AF37;
-    /* Gold Color */
 }
 
 .section-title::after {
@@ -458,7 +455,6 @@ p {
     align-items: start;
 }
 
-/* Left Column: Text & Links */
 .contact-info h3 {
     font-size: 1.6rem;
     margin-bottom: 15px;
@@ -501,7 +497,6 @@ p {
     color: #D4AF37;
 }
 
-/* Social Media Icons */
 .social-links {
     display: flex;
     gap: 15px;
@@ -528,7 +523,6 @@ p {
     transform: translateY(-3px);
 }
 
-/* Right Column: Form */
 .contact-form {
     display: flex;
     flex-direction: column;
@@ -577,7 +571,6 @@ p {
     transform: translateY(-2px);
 }
 
-/* Responsive Design for Mobile */
 @media (max-width: 768px) {
     .contact-container {
         grid-template-columns: 1fr;

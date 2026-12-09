@@ -109,6 +109,7 @@ p {
 }
 
 .btn {
+    color:white;
     display: inline-block;
     padding: 12px 21px;
     border: 2px solid var(--gold);
@@ -116,6 +117,7 @@ p {
     margin: 7px 9px 0 0;
     font-weight: bold;
     transition: .2s
+    
 }
 
 .btn.primary {
@@ -284,7 +286,6 @@ p {
     margin-bottom: 18px;
 }
 
-/* Golden Buttons */
 .button-group {
     display: flex;
     gap: 20px;
@@ -443,7 +444,6 @@ p {
     display: block;
     width: 80px;
     height: 3px;
-    background-color: #D4AF37;
     margin: 10px auto 0;
     border-radius: 2px;
 }
